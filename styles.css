@@ -150,13 +150,12 @@ body {
   display: flex;
   align-items: center;
   background-color: var(--bg-main);
-  padding: 74px 0 36px;
+  padding: 96px 0 56px;
 }
 
 .hero-brand-lockup {
   max-width: 500px;
   margin: 0 auto;
-  margin-top: 50px;
 }
 
 .hero-slide-img {
@@ -174,8 +173,8 @@ body {
   letter-spacing: 1.2px;
   color: #e6e6e6;
   text-transform: uppercase;
-  margin-top: 6px;
-  margin-bottom: 12px;
+  margin-top: 12px;
+  margin-bottom: 20px;
 }
 
 .hero-slogan {
@@ -183,7 +182,8 @@ body {
   font-weight: 800;
   letter-spacing: 1.6px;
   text-transform: uppercase;
-  line-height: 23px;
+  line-height: 28px;
+  margin-bottom: 28px;
 }
 
 .hero-slogan .highlight {
@@ -195,15 +195,16 @@ body {
   font-weight: 800;
   letter-spacing: 0px;
   color: var(--text-white);
+  margin-bottom: 10px;
 }
 
 .hero-question {
   font-size: 15px;
   font-weight: 700;
-  line-height: 22px;
+  line-height: 23px;
   color: #f0f0f0;
   max-width: 390px;
-  margin: 0 auto;
+  margin: 0 auto 24px;
 }
 
 .red-accent {
@@ -509,7 +510,7 @@ body {
 
   .hero-section {
     min-height: 560px;
-    padding: 104px 0 64px;
+    padding: 124px 0 76px;
   }
 
   .hero-slide-img {
@@ -518,24 +519,26 @@ body {
 
   .logo-tagline {
     font-size: 22px;
-    margin-top: 8px;
-    margin-bottom: 18px;
+    margin-top: 14px;
+    margin-bottom: 26px;
   }
 
   .hero-slogan {
     font-size: 19px;
-    line-height: 30px;
+    line-height: 31px;
     letter-spacing: 2px;
+    margin-bottom: 0px;
   }
 
   .hero-kicker {
     font-size: 22px;
+    margin-bottom: 12px;
   }
 
   .hero-question {
     font-size: 19px;
-    line-height: 28px;
-    margin: 0;
+    line-height: 29px;
+    margin: 0 0 28px;
   }
 
   .btn-ss-primary,
