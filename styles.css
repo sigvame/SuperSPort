@@ -21,7 +21,7 @@ body {
   overflow-x: hidden;
 }
 
-/* Навбар (прежний стиль ссылок навигации, в одну строку на мобильном) */
+/* Навбар */
 .navbar-ss {
   background-color: rgba(5, 5, 5, 0.96);
   backdrop-filter: blur(8px);
@@ -59,6 +59,17 @@ body {
 
 .nav-link:hover {
   color: var(--text-white) !important;
+}
+
+@media (max-width: 991px) {
+  .navbar-ss .container {
+    flex-wrap: wrap;
+  }
+
+  .navbar-ss .navbar-collapse {
+    flex-basis: 100%;
+    width: 100%;
+  }
 }
 
 .btn-cart-ss {
@@ -608,7 +619,10 @@ body {
   .btn-filter-ss,
   .btn-add-ss {
     transition: none;
-    transform: none;
     filter: none;
+  }
+
+  .catalog-item.is-visible {
+    transform: none;
   }
 }
