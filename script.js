@@ -91,10 +91,6 @@ document.addEventListener('DOMContentLoaded', function () {
           }, ANIMATION_MS);
         }
       });
-
-      requestAnimationFrame(function () {
-        playFlip(prevPositions);
-      });
     });
   });
 });
