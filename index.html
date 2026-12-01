@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>SS - SUPER SPORT</title>
+  <title>SUPER SPORT — Drop 01</title>
 
   <!-- Bootstrap 5 CSS -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -13,19 +13,19 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
 
-  <!-- Отдельный файл стилей -->
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
 
   <!-- Навбар -->
   <nav class="navbar navbar-expand-lg navbar-dark navbar-ss fixed-top">
-    <div class="container">
-      <a class="navbar-brand-ss" href="#">SS <span>//</span> SUPER SPORT</a>
+    <div class="container flex-nowrap align-items-center justify-content-between">
+      <a class="navbar-brand-ss text-nowrap" href="#">SS <span>//</span> SUPER SPORT</a>
 
-      <div class="d-flex align-items-center gap-2 order-lg-3">
-        <button class="btn btn-cart-ss" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartDrawer" aria-controls="cartDrawer">
-          KOSZYK <span class="cart-count">(0)</span>
+      <div class="d-flex align-items-center flex-nowrap gap-2 order-lg-3">
+        <button class="btn btn-cart-ss text-nowrap" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartDrawer" aria-controls="cartDrawer">
+          KOSZYK <span class="cart-count">(2)</span>
         </button>
         <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Przełącz nawigację">
           <span class="navbar-toggler-icon"></span>
@@ -48,7 +48,7 @@
   <!-- Макет боковой корзины (без реального функционала) -->
   <div class="offcanvas offcanvas-end offcanvas-ss" tabindex="-1" id="cartDrawer" aria-labelledby="cartDrawerLabel">
     <div class="offcanvas-header">
-      <h2 class="offcanvas-title" id="cartDrawerLabel">KOSZYK (0)</h2>
+      <h2 class="offcanvas-title" id="cartDrawerLabel">KOSZYK (2)</h2>
       <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Zamknij"></button>
     </div>
     <div class="offcanvas-body d-flex flex-column justify-content-between">
@@ -83,7 +83,7 @@
   <!-- Шапка -->
   <header class="hero-section">
     <div class="container">
-      <div class="row align-items-center gy-5">
+      <div class="row align-items-center gy-4 gy-lg-5">
 
         <div class="col-12 col-lg-7 text-center">
           <div class="hero-brand-lockup">
@@ -101,7 +101,7 @@
           <p class="hero-question">
             Poprzez <span class="red-accent">kontrowersje i prowokacje</span> budujemy popularność i stałą grupę klientów.
           </p>
-          <div class="d-flex flex-wrap justify-content-center justify-content-lg-start gap-2 gap-sm-3 mt-4">
+          <div class="d-flex flex-wrap justify-content-center justify-content-lg-start gap-2 gap-sm-3 mt-3 mt-sm-4">
             <a href="#kolekcja" class="btn btn-ss-primary">Zobacz Drop 01</a>
             <a href="#zasady" class="btn btn-ss-outline">Poznaj zasady</a>
           </div>
@@ -119,8 +119,8 @@
         <div class="d-flex flex-column flex-md-row justify-content-between align-items-start align-items-md-center gap-3 mb-4">
           <h1 class="section-title mb-0">DROP 01</h1>
 
-          <!-- Фильтры по категориям -->
-          <div class="filter-bar d-flex flex-wrap gap-2" role="group" aria-label="Filtrowanie kategorii">
+          <!-- Контрастные компактные фильтры категорий -->
+          <div class="filter-bar d-flex flex-wrap gap-1 gap-sm-2" role="group" aria-label="Filtrowanie kategorii">
             <button type="button" class="btn btn-filter-ss is-active" data-category="all">Wszystko</button>
             <button type="button" class="btn btn-filter-ss" data-category="napoje">Napoje</button>
             <button type="button" class="btn btn-filter-ss" data-category="suplementy">Suplementy</button>
@@ -285,7 +285,7 @@
     <!-- Раздел правил и контактов -->
     <section id="zasady" class="section-ss section-border-top">
       <div class="container">
-        <h2 class="section-title mb-4">ZASADY</h2>
+        <h2 class="section-title mb-4">ZASADY GRY</h2>
 
         <div class="row g-4">
           <div class="col-12 col-md-4">
@@ -308,7 +308,7 @@
             <div class="rule-box h-100">
               <div class="rule-num">03</div>
               <h3 class="rule-title">Własne zasady</h3>
-              <p class="rule-text">Zero polityki, zero słodzenia - chłodny charakter.</p>
+              <p class="rule-text">Zero polityki, zero słodzenia — chłodny charakter.</p>
             </div>
           </div>
         </div>
@@ -318,21 +318,22 @@
           <div class="row align-items-center gy-3">
             <div class="col-12 col-md-4">
               <div class="contact-label">KONTAKT</div>
-              <div class="contact-value">kontakt@supersport.pl</div>
+              <div class="contact-value">kontakt@supersport-drop.pl</div>
             </div>
             <div class="col-12 col-md-4">
               <div class="contact-label">SOCIAL</div>
-              <div class="contact-value">@SSsupersport</div>
+              <div class="contact-value">@supersport.outofthecrowd</div>
             </div>
             <div class="col-12 col-md-4">
               <div class="contact-label">LOKALIZACJA</div>
-              <div class="contact-value">Poland · Poznan</div>
+              <div class="contact-value">Poznań · Drop 01 Concept</div>
             </div>
           </div>
         </div>
 
       </div>
     </section>
+
   </main>
 
   <footer class="footer-ss section-border-top">
@@ -341,8 +342,6 @@
       <div class="footer-note">Out of the crowd.</div>
     </div>
   </footer>
-
-  <script src="script.js"></script>
 
   <!-- Bootstrap 5 JS -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
