@@ -248,13 +248,14 @@ body {
   flex-direction: column;
   align-items: center;
   gap: 6px;
-  font-size: 46px;
-  font-weight: 800;
-  line-height: 46px;
-  color: rgba(255, 255, 255, 0.055);
-  text-shadow: 0px 0px 18px rgba(200, 29, 37, 0.08);
+  font-size: 48px;
+  font-weight: 900;
+  line-height: 48px;
+  color: rgba(255, 255, 255, 0.16);
+  text-shadow:
+    0px 0px 12px rgba(255, 255, 255, 0.11),
+    0px 0px 22px rgba(200, 29, 37, 0.14);
 }
-
 .hero-rune-col--right {
   margin-top: 52px;
 }
@@ -330,7 +331,7 @@ body {
     font-size: 64px;
     line-height: 62px;
     gap: 8px;
-    color: rgba(255, 255, 255, 0.06);
+    color: rgba(255, 255, 255, 0.26);
   }
 
   .hero-rune-col--right {
