@@ -1,8 +1,12 @@
+/* ==========================================================================
+   1. VARIABLES & BASE
+   ========================================================================== */
 :root {
   --bg-main: #050505;
   --bg-card: #0c0c0c;
   --bg-elevated: #141414;
   --accent-red: #c81d25;
+  --accent-red-hover: #a3151c;
   --steel-light: #9aa4b2;
   --steel-mid: #6e7887;
   --text-white: #ffffff;
@@ -24,11 +28,18 @@ body {
 }
 
 .rune-font {
-  font-family: 'Noto Sans Runic', 'Segoe UI Historic', sans-serif;
+  font-family: 'Noto Sans Runic', 'Shojumaru', cursive;
   font-weight: 400;
 }
 
-/* Навбар */
+.red-accent {
+  color: var(--accent-red);
+  font-weight: 800;
+}
+
+/* ==========================================================================
+   2. NAVIGATION
+   ========================================================================== */
 .navbar-ss {
   background-color: rgba(5, 5, 5, 0.96);
   backdrop-filter: blur(8px);
@@ -100,7 +111,9 @@ body {
   color: var(--accent-red);
 }
 
-/* Макет боковой корзины */
+/* ==========================================================================
+   3. CART DRAWER
+   ========================================================================== */
 .offcanvas-ss {
   background-color: #080808;
   color: var(--text-white);
@@ -162,7 +175,9 @@ body {
   font-weight: 900;
 }
 
-/* Шапка */
+/* ==========================================================================
+   4. HERO & RUNES
+   ========================================================================== */
 .hero-section {
   min-height: 680px;
   min-height: calc(100svh - 24px);
@@ -172,6 +187,11 @@ body {
   padding: 120px 0 88px;
   position: relative;
   overflow: hidden;
+}
+
+.hero-content-layer {
+  position: relative;
+  z-index: 2;
 }
 
 .hero-brand-lockup {
@@ -235,17 +255,7 @@ body {
   margin: 14px auto 32px;
 }
 
-.red-accent {
-  color: var(--accent-red);
-  font-weight: 800;
-}
-
-.hero-content-layer {
-  position: relative;
-  z-index: 2;
-}
-
-/* Фланговые рунические */
+/* Боковые столбцы рун: подняты выше и сжаты по шагу */
 .hero-rune-bg {
   position: absolute;
   inset: 0;
@@ -253,7 +263,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 58px 14px 0;
+  padding: 24px 14px 0;
   pointer-events: none;
   user-select: none;
 }
@@ -263,9 +273,8 @@ body {
   flex-direction: column;
   align-items: center;
   gap: 18px;
-  font-family: 'Noto Sans Runic', 'Shojumaru', cursive;
-  font-size: 38px;
-  line-height: 40px;
+  font-size: 36px;
+  line-height: 38px;
   color: rgba(148, 160, 176, 0.34);
   text-shadow:
     0px 1px 0px rgba(215, 224, 236, 0.25),
@@ -297,12 +306,12 @@ body {
   transform: translateX(-6px) rotate(-11deg) skewX(7deg) scale(1.1);
 }
 
-.title-rune {
-  color: var(--accent-red);
-  font-size: 21px;
-  margin-right: 8px;
-  letter-spacing: 2px;
-  vertical-align: middle;
+.hero-rune-col--left {
+  margin-top: -42px;
+}
+
+.hero-rune-col--right {
+  margin-top: 6px;
 }
 
 .rune-brush-stroke {
@@ -315,6 +324,14 @@ body {
 
 .rune-brush-stroke span {
   display: block;
+}
+
+.title-rune {
+  color: var(--accent-red);
+  font-size: 21px;
+  margin-right: 8px;
+  letter-spacing: 2px;
+  vertical-align: middle;
 }
 
 .section-rune-line {
@@ -336,36 +353,32 @@ body {
   letter-spacing: 2px;
 }
 
-.hero-rune-col--left {
-  margin-top: 0px;
-  gap: 18px;
-}
-
-.hero-rune-col--right {
-  margin-top: 48px;
-  gap: 18px;
-}
-
-/* Кнопки */
-.btn-ss-primary {
-  background-color: var(--accent-red);
-  color: var(--text-white);
-  border: 1px solid var(--accent-red);
+/* ==========================================================================
+   5. BUTTONS & FILTERS
+   ========================================================================== */
+.btn-ss-primary,
+.btn-ss-outline {
   border-radius: 0px;
   padding: 11px 20px;
   font-size: 11px;
-  font-weight: 800;
   letter-spacing: 1.5px;
   text-transform: uppercase;
   width: auto;
   display: inline-block;
-  transition: background-color 180ms ease, border-color 180ms ease;
+  transition: background-color 180ms ease, border-color 180ms ease, color 180ms ease;
+}
+
+.btn-ss-primary {
+  background-color: var(--accent-red);
+  color: var(--text-white);
+  border: 1px solid var(--accent-red);
+  font-weight: 800;
 }
 
 .btn-ss-primary:hover,
 .btn-ss-primary:disabled {
-  background-color: #a3151c;
-  border-color: #a3151c;
+  background-color: var(--accent-red-hover);
+  border-color: var(--accent-red-hover);
   color: var(--text-white);
 }
 
@@ -373,15 +386,7 @@ body {
   background-color: transparent;
   color: var(--text-white);
   border: 1px solid var(--border-subtle);
-  border-radius: 0px;
-  padding: 11px 20px;
-  font-size: 11px;
   font-weight: 700;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
-  width: auto;
-  display: inline-block;
-  transition: border-color 180ms ease, color 180ms ease;
 }
 
 .btn-ss-outline:hover {
@@ -389,7 +394,6 @@ body {
   color: var(--text-white);
 }
 
-/* Фильтры категорий */
 .btn-filter-ss {
   background-color: #1c1c1c;
   color: #ffffff;
@@ -415,7 +419,9 @@ body {
   color: #ffffff;
 }
 
-/* Витрина и разделы */
+/* ==========================================================================
+   6. CATALOG & CARDS
+   ========================================================================== */
 .section-ss {
   padding: 52px 0;
 }
@@ -431,7 +437,6 @@ body {
   text-transform: uppercase;
 }
 
-/* Плавная анимация карточек */
 .catalog-item {
   opacity: 0;
   transform: translate3d(0px, 16px, 0px) scale(0.98);
@@ -550,8 +555,11 @@ body {
   color: var(--text-white);
 }
 
-/* Правила и контакты */
-.rule-box {
+/* ==========================================================================
+   7. RULES & CONTACT
+   ========================================================================== */
+.rule-box,
+.contact-box {
   background-color: var(--bg-card);
   border: 1px solid var(--border-subtle);
   padding: 18px;
@@ -580,12 +588,6 @@ body {
   margin-bottom: 0;
 }
 
-.contact-box {
-  background-color: var(--bg-card);
-  border: 1px solid var(--border-subtle);
-  padding: 18px;
-}
-
 .contact-label {
   font-size: 11px;
   font-weight: 800;
@@ -602,7 +604,9 @@ body {
   word-break: break-word;
 }
 
-/* Подвал */
+/* ==========================================================================
+   8. FOOTER
+   ========================================================================== */
 .footer-ss {
   padding: 24px 0;
 }
@@ -623,7 +627,9 @@ body {
   color: var(--text-muted);
 }
 
-/* Планшеты и десктопы (992px и шире) */
+/* ==========================================================================
+   9. RESPONSIVE (992px AND UP) & ACCESSIBILITY
+   ========================================================================== */
 @media (min-width: 992px) {
   .navbar-ss {
     min-height: 64px;
@@ -682,23 +688,22 @@ body {
   }
 
   .hero-rune-bg {
-    padding: 64px 48px 0;
+    padding: 36px 48px 0;
   }
 
   .hero-rune-col {
-    font-size: 62px;
-    line-height: 64px;
-    gap: 22px;
+    font-size: 58px;
+    line-height: 60px;
+    gap: 15px;
     color: rgba(154, 164, 178, 0.36);
   }
 
   .hero-rune-col--left {
-    margin-top: 0px;
-    gap: 22px;
+    margin-top: -56px;
   }
+
   .hero-rune-col--right {
-    margin-top: 78px;
-    gap: 22px;
+    margin-top: 16px;
   }
 
   .title-rune {
