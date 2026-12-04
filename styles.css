@@ -297,10 +297,6 @@ body {
   transform: translateX(-6px) rotate(-11deg) skewX(7deg) scale(1.1);
 }
 
-.hero-rune-col--right {
-  margin-top: 56px;
-}
-
 .title-rune {
   color: var(--accent-red);
   font-size: 21px;
@@ -338,6 +334,16 @@ body {
 .footer-runes {
   color: var(--accent-red);
   letter-spacing: 2px;
+}
+
+.hero-rune-col--left {
+  margin-top: 0px;
+  gap: 18px;
+}
+
+.hero-rune-col--right {
+  margin-top: 48px;
+  gap: 18px;
 }
 
 /* Кнопки */
@@ -686,8 +692,13 @@ body {
     color: rgba(154, 164, 178, 0.36);
   }
 
+  .hero-rune-col--left {
+    margin-top: 0px;
+    gap: 22px;
+  }
   .hero-rune-col--right {
-    margin-top: 84px;
+    margin-top: 64px;
+    gap: 22px;
   }
 
   .title-rune {
