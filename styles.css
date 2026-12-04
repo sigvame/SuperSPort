@@ -336,9 +336,13 @@ body {
 
 .section-rune-line {
   font-size: 13px;
-  letter-spacing: 4px;
   color: rgba(154, 164, 178, 0.38);
   user-select: none;
+  line-height: 14px;
+  letter-spacing: -0.5px;
+  white-space: nowrap;
+  min-width: 0px;
+  overflow: hidden;
 }
 
 .rule-rune {
@@ -558,6 +562,8 @@ body {
 /* ==========================================================================
    7. RULES & CONTACT
    ========================================================================== */
+
+
 .rule-box,
 .contact-box {
   background-color: var(--bg-card);
@@ -602,6 +608,22 @@ body {
   font-weight: 700;
   color: var(--text-white);
   word-break: break-word;
+}
+
+@media (min-width: 576px) {
+  .section-rune-line {
+    font-size: 13px;
+    line-height: 16px;
+    letter-spacing: 1px;
+  }
+}
+
+@media (min-width: 768px) {
+  .section-rune-line {
+    font-size: 15px;
+    line-height: 20px;
+    letter-spacing: 3px;
+  }
 }
 
 /* ==========================================================================
