@@ -3,6 +3,8 @@
   --bg-card: #0c0c0c;
   --bg-elevated: #141414;
   --accent-red: #c81d25;
+  --steel-light: #9aa4b2;
+  --steel-mid: #6e7887;
   --text-white: #ffffff;
   --text-muted: #b8b8b8;
   --border-subtle: rgba(255, 255, 255, 0.16);
@@ -19,6 +21,11 @@ body {
   font-family: 'Montserrat', sans-serif;
   font-size: 16px;
   overflow-x: hidden;
+}
+
+.rune-font {
+  font-family: 'Noto Sans Runic', 'Segoe UI Historic', sans-serif;
+  font-weight: 400;
 }
 
 /* Навбар */
@@ -157,11 +164,12 @@ body {
 
 /* Шапка */
 .hero-section {
-  min-height: 460px;
+  min-height: 680px;
+  min-height: calc(100svh - 24px);
   display: flex;
   align-items: center;
-  background-color: var(--bg-main);
-  padding: 96px 0 56px;
+  background: radial-gradient(circle at 50% 48%, #0a0b0d 0%, #050505 68%);
+  padding: 120px 0 88px;
   position: relative;
   overflow: hidden;
 }
@@ -173,7 +181,7 @@ body {
 
 .hero-slide-img {
   width: 100%;
-  max-width: 280px;
+  max-width: 290px;
   height: auto;
   display: block;
   margin: 0 auto;
@@ -181,13 +189,21 @@ body {
 
 .logo-tagline {
   font-family: 'Caveat', cursive;
-  font-size: 18px;
+  font-size: 19px;
   font-weight: 700;
-  letter-spacing: 1.2px;
+  letter-spacing: 1.4px;
   color: #e6e6e6;
   text-transform: uppercase;
-  margin-top: 12px;
-  margin-bottom: 20px;
+  margin-top: 16px;
+  margin-bottom: 18px;
+}
+
+.hero-rune-strip {
+  font-size: 15px;
+  letter-spacing: 6px;
+  color: var(--steel-light);
+  margin-bottom: 24px;
+  user-select: none;
 }
 
 .hero-slogan {
@@ -195,8 +211,8 @@ body {
   font-weight: 800;
   letter-spacing: 1.6px;
   text-transform: uppercase;
-  line-height: 28px;
-  margin-bottom: 28px;
+  line-height: 30px;
+  margin-bottom: 36px;
 }
 
 .hero-slogan .highlight {
@@ -204,20 +220,19 @@ body {
 }
 
 .hero-kicker {
-  font-size: 17px;
+  font-size: 18px;
   font-weight: 800;
-  letter-spacing: 0px;
   color: var(--text-white);
-  margin-bottom: 10px;
+  margin-bottom: 14px;
 }
 
 .hero-question {
   font-size: 15px;
   font-weight: 700;
-  line-height: 23px;
+  line-height: 25px;
   color: #f0f0f0;
   max-width: 390px;
-  margin: 0 auto 24px;
+  margin: 0 auto 32px;
 }
 
 .red-accent {
@@ -230,126 +245,61 @@ body {
   z-index: 2;
 }
 
+/* Фланговые рунические */
 .hero-rune-bg {
   position: absolute;
   inset: 0;
   z-index: 1;
   display: flex;
   align-items: center;
-  justify-content: center;
-  gap: 28px;
+  justify-content: space-between;
+  padding: 58px 14px 0;
   pointer-events: none;
   user-select: none;
-  padding-top: 40px;
 }
 
 .hero-rune-col {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 6px;
-  font-size: 48px;
-  font-weight: 900;
-  line-height: 48px;
-  color: rgba(255, 255, 255, 0.16);
+  gap: 18px;
+  font-size: 38px;
+  line-height: 40px;
+  color: rgba(148, 160, 176, 0.34);
   text-shadow:
-    0px 0px 12px rgba(255, 255, 255, 0.11),
-    0px 0px 22px rgba(200, 29, 37, 0.14);
+    0px 1px 0px rgba(215, 224, 236, 0.25),
+    0px 0px 16px rgba(110, 120, 135, 0.18);
 }
+
 .hero-rune-col--right {
-  margin-top: 52px;
-}
-
-.hero-rune-divider {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 10px;
-  color: rgba(200, 29, 37, 0.24);
-  font-size: 16px;
-  line-height: 18px;
-}
-
-.rune-axis-line {
-  width: 1px;
-  height: 48px;
-  background: linear-gradient(
-    180deg,
-    rgba(200, 29, 37, 0) 0%,
-    rgba(200, 29, 37, 0.35) 50%,
-    rgba(200, 29, 37, 0) 100%
-  );
-}
-
-.rune-axis-symbol {
-  letter-spacing: 0px;
-}
-
-.hero-rune-strip {
-  font-size: 13px;
-  font-weight: 700;
-  letter-spacing: 5px;
-  color: rgba(200, 29, 37, 0.72);
-  margin-bottom: 14px;
-  user-select: none;
+  margin-top: 56px;
 }
 
 .title-rune {
   color: var(--accent-red);
-  font-size: 20px;
-  margin-right: 6px;
+  font-size: 21px;
+  margin-right: 8px;
   letter-spacing: 2px;
   vertical-align: middle;
 }
 
 .section-rune-line {
-  font-size: 12px;
-  letter-spacing: 3px;
-  color: rgba(255, 255, 255, 0.24);
+  font-size: 13px;
+  letter-spacing: 4px;
+  color: rgba(154, 164, 178, 0.38);
   user-select: none;
 }
 
 .rule-rune {
-  font-size: 16px;
-  line-height: 18px;
-  color: rgba(200, 29, 37, 0.65);
+  font-size: 18px;
+  line-height: 20px;
+  color: var(--accent-red);
   user-select: none;
 }
 
 .footer-runes {
-  color: rgba(200, 29, 37, 0.7);
+  color: var(--accent-red);
   letter-spacing: 2px;
-}
-
-@media (min-width: 992px) {
-  .hero-rune-bg {
-    gap: 44px;
-    padding-top: 48px;
-  }
-
-  .hero-rune-col {
-    font-size: 64px;
-    line-height: 62px;
-    gap: 8px;
-    color: rgba(255, 255, 255, 0.26);
-  }
-
-  .hero-rune-col--right {
-    margin-top: 70px;
-  }
-
-  .hero-rune-divider {
-    font-size: 18px;
-    gap: 12px;
-  }
-
-  .rune-axis-line {
-    height: 64px;
-  }
-
-  .title-rune {
-    font-size: 24px;
-  }
 }
 
 /* Кнопки */
@@ -358,7 +308,7 @@ body {
   color: var(--text-white);
   border: 1px solid var(--accent-red);
   border-radius: 0px;
-  padding: 10px 18px;
+  padding: 11px 20px;
   font-size: 11px;
   font-weight: 800;
   letter-spacing: 1.5px;
@@ -380,7 +330,7 @@ body {
   color: var(--text-white);
   border: 1px solid var(--border-subtle);
   border-radius: 0px;
-  padding: 10px 18px;
+  padding: 11px 20px;
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 1.5px;
@@ -395,7 +345,7 @@ body {
   color: var(--text-white);
 }
 
-/* Контрастные и компактные кнопки категорий */
+/* Фильтры категорий */
 .btn-filter-ss {
   background-color: #1c1c1c;
   color: #ffffff;
@@ -423,7 +373,7 @@ body {
 
 /* Витрина и разделы */
 .section-ss {
-  padding: 44px 0;
+  padding: 52px 0;
 }
 
 .section-border-top {
@@ -437,7 +387,7 @@ body {
   text-transform: uppercase;
 }
 
-/* Плавная анимация появления, опускания и затемнения карточек */
+/* Плавная анимация карточек */
 .catalog-item {
   opacity: 0;
   transform: translate3d(0px, 16px, 0px) scale(0.98);
@@ -649,8 +599,9 @@ body {
   }
 
   .hero-section {
-    min-height: 560px;
-    padding: 124px 0 76px;
+    min-height: 740px;
+    min-height: calc(100vh - 20px);
+    padding: 140px 0 96px;
   }
 
   .hero-slide-img {
@@ -659,31 +610,55 @@ body {
 
   .logo-tagline {
     font-size: 22px;
-    margin-top: 14px;
-    margin-bottom: 26px;
+    margin-top: 16px;
+    margin-bottom: 22px;
+  }
+
+  .hero-rune-strip {
+    font-size: 16px;
+    margin-bottom: 28px;
   }
 
   .hero-slogan {
     font-size: 19px;
-    line-height: 31px;
+    line-height: 32px;
     letter-spacing: 2px;
     margin-bottom: 0px;
   }
 
   .hero-kicker {
     font-size: 22px;
-    margin-bottom: 12px;
+    margin-bottom: 14px;
   }
 
   .hero-question {
     font-size: 19px;
-    line-height: 29px;
-    margin: 0 0 28px;
+    line-height: 30px;
+    margin: 0 0 32px;
+  }
+
+  .hero-rune-bg {
+    padding: 64px 48px 0;
+  }
+
+  .hero-rune-col {
+    font-size: 62px;
+    line-height: 64px;
+    gap: 22px;
+    color: rgba(154, 164, 178, 0.36);
+  }
+
+  .hero-rune-col--right {
+    margin-top: 84px;
+  }
+
+  .title-rune {
+    font-size: 25px;
   }
 
   .btn-ss-primary,
   .btn-ss-outline {
-    padding: 11px 22px;
+    padding: 12px 24px;
     font-size: 12px;
     letter-spacing: 1.8px;
   }
@@ -695,7 +670,7 @@ body {
   }
 
   .section-ss {
-    padding: 64px 0;
+    padding: 68px 0;
   }
 
   .section-title {
