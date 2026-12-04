@@ -339,7 +339,7 @@ body {
   color: rgba(154, 164, 178, 0.38);
   user-select: none;
   line-height: 14px;
-  letter-spacing: -0.5px;
+  letter-spacing: 0px;
   white-space: nowrap;
   min-width: 0px;
   overflow: hidden;
