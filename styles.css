@@ -263,12 +263,38 @@ body {
   flex-direction: column;
   align-items: center;
   gap: 18px;
+  font-family: 'Noto Sans Runic', 'Shojumaru', cursive;
   font-size: 38px;
   line-height: 40px;
   color: rgba(148, 160, 176, 0.34);
   text-shadow:
     0px 1px 0px rgba(215, 224, 236, 0.25),
     0px 0px 16px rgba(110, 120, 135, 0.18);
+}
+
+.hero-rune-col span {
+  display: inline-block;
+  transform-origin: center center;
+}
+
+.hero-rune-col span:nth-child(1) {
+  transform: translateX(-6px) rotate(-13deg) skewX(8deg) scale(1.12);
+}
+
+.hero-rune-col span:nth-child(2) {
+  transform: translateX(7px) rotate(11deg) skewY(-7deg) scale(1.08);
+}
+
+.hero-rune-col span:nth-child(3) {
+  transform: translateX(-5px) rotate(-15deg) skewX(-6deg) scale(1.15);
+}
+
+.hero-rune-col span:nth-child(4) {
+  transform: translateX(8px) rotate(12deg) skewY(8deg) scale(1.08);
+}
+
+.hero-rune-col span:nth-child(5) {
+  transform: translateX(-6px) rotate(-11deg) skewX(7deg) scale(1.1);
 }
 
 .hero-rune-col--right {
@@ -281,6 +307,18 @@ body {
   margin-right: 8px;
   letter-spacing: 2px;
   vertical-align: middle;
+}
+
+.rune-brush-stroke {
+  filter: url(#rune-brush);
+  color: rgba(154, 164, 178, 0.42);
+  text-shadow:
+    0px 1px 0px rgba(220, 228, 240, 0.25),
+    0px 0px 14px rgba(110, 120, 135, 0.22);
+}
+
+.rune-brush-stroke span {
+  display: block;
 }
 
 .section-rune-line {
